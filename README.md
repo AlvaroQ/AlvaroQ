@@ -21,12 +21,20 @@ I lead app development at **B-FY**, a passwordless identity platform, where I ow
 | Project | What it does | Stack |
 |---------|--------------|-------|
 | [acta-minutes](https://github.com/AlvaroQ/acta-minutes) | Records your macOS meetings, transcribes them locally with Whisper and has Claude draft the minutes. Every point cites the second it was said. No bot in the call, no audio leaving the Mac. | Swift, Core Audio, whisper.cpp, Claude Code |
-| [invirtiendo.site](https://www.invirtiendo.site/) · live | Real-time market monitor: ~436 companies, weekly GARP ranking, 13F smart money and ETF X-ray, guarded by ~650 test files. | Next.js 16, React 19, Firebase, SEC EDGAR |
+| [invirtiendo.site](https://www.invirtiendo.site/) | Real-time market monitor: ~436 companies, weekly GARP ranking, 13F smart money and ETF X-ray, guarded by ~650 test files. | Next.js 16, React 19, Firebase, SEC EDGAR |
 | [Adivina Perro](https://play.google.com/store/apps/details?id=com.alvaroquintana.adivinaperro) · Google Play | Recognises 120 dog breeds on-device in milliseconds, fully offline, plus a breed quiz with 4 game modes. | KMP, Compose MP, TFLite, MobileNet V2 |
 | [Chart Analyzer](https://chart-analyzer-and-stock-news.vercel.app/) · [code](https://github.com/AlvaroQ/chart-analyzer-and-stock-news) | Two AI agents: one tracks a ticker's news in real time, the other reads candlestick charts for patterns, support and resistance. Bring your own key, 4 providers. | Next.js, Gemini, Claude, OpenAI, Perplexity |
 | [RAG Chatbot](https://alvaroq.github.io/) | The assistant in my portfolio: answers about my career in under a second and says it has no data instead of making it 
 
+## 🌱 Open source
 
+| Project | Contribution | Status |
+|---------|--------------|--------|
+| [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) · Rust | Tailscale access never started on macOS: root-cause diagnosis and fix ([#731](https://github.com/Gentleman-Programming/gentle-shell-gpui/issues/731), [#743](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/743)) | ✅ Merged |
+| [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) · Rust | Physical Android phones in the device panel ([#1062](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/1062)) | 🔍 In review |
+| [gmrtd](https://github.com/gmrtd/gmrtd) · Go | Chip Authentication fails on 3DES chips: ICAO 9303 protocol-level diagnosis ([#651](https://github.com/gmrtd/gmrtd/issues/651)) | 📝 Reported |
+
+**[→ Details on the portfolio](https://alvaroq.github.io/#opensource)**
 
 | Stack | Tech |
 |---|---|
