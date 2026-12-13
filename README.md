@@ -24,7 +24,7 @@ I lead app development at **B-FY**, a passwordless identity platform, where I ow
 | [invirtiendo.site](https://www.invirtiendo.site/) | Real-time market monitor: ~436 companies, weekly GARP ranking, 13F smart money and ETF X-ray, guarded by ~650 test files. | Next.js 16, React 19, Firebase, SEC EDGAR |
 | [Adivina Perro](https://play.google.com/store/apps/details?id=com.alvaroquintana.adivinaperro) · Google Play | Recognises 120 dog breeds on-device in milliseconds, fully offline, plus a breed quiz with 4 game modes. | KMP, Compose MP, TFLite, MobileNet V2 |
 | [Chart Analyzer](https://chart-analyzer-and-stock-news.vercel.app/) · [code](https://github.com/AlvaroQ/chart-analyzer-and-stock-news) | Two AI agents: one tracks a ticker's news in real time, the other reads candlestick charts for patterns, support and resistance. Bring your own key, 4 providers. | Next.js, Gemini, Claude, OpenAI, Perplexity |
-| [RAG Chatbot](https://alvaroq.github.io/) | The assistant in my portfolio: answers about my career in under a second and says it has no data instead of making it 
+| [RAG Chatbot](https://alvaroq.github.io/) | The assistant in my portfolio: answers about my career in under a second and says it has no data instead of making it up. | Cloudflare Workers, Vectorize, Mistral Small 3.1, EmbeddingGemma |
 
 ## 🌱 Open source
 
