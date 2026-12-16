@@ -30,9 +30,10 @@ I lead app development at **B-FY**, a passwordless identity platform, where I ow
 
 | Project | Contribution | Status |
 |---------|--------------|--------|
+| [gmrtd](https://github.com/gmrtd/gmrtd) · Go | Chip Authentication fails on 3DES chips: ICAO 9303 diagnosis and MSE:Set KAT fallback, released in v1.11.8 ([#651](https://github.com/gmrtd/gmrtd/issues/651), [#653](https://github.com/gmrtd/gmrtd/pull/653)) | ✅ Merged |
 | [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) · Rust | Tailscale access never started on macOS: root-cause diagnosis and fix ([#731](https://github.com/Gentleman-Programming/gentle-shell-gpui/issues/731), [#743](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/743)) | ✅ Merged |
 | [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) · Rust | Physical Android phones in the device panel ([#1062](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/1062)) | 🔍 In review |
-| [gmrtd](https://github.com/gmrtd/gmrtd) · Go | Chip Authentication fails on 3DES chips: ICAO 9303 protocol-level diagnosis ([#651](https://github.com/gmrtd/gmrtd/issues/651)) | 📝 Reported |
+
 
 **[→ Details on the portfolio](https://alvaroq.github.io/#opensource)**
 
